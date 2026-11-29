@@ -1,7 +1,67 @@
 {
   "name": "SDTV LIVE",
-  "total": 1522,
+  "total": 1529,
   "channels": [
+    {
+      "name": "2nd Test - Day 3 - 29 Nov 2026 [ENG] - India Tour of New Zealand 2026",
+      "category": "sonyliv-Cricket",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",
+      "tvg_id": "",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795959843~acl=/*~id=12563722345694017422565537914015~hmac=d79dd7cd339a58043647a8750c61467744335a53aaf91b0223b45682de8f7e1d",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "2nd Test - Day 3 - 29 Nov 2026 [HIN] - India Tour of New Zealand 2026",
+      "category": "sonyliv-Cricket",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",
+      "tvg_id": "",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795959843~acl=/*~id=12563722345694017422565537914015~hmac=d79dd7cd339a58043647a8750c61467744335a53aaf91b0223b45682de8f7e1d",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "2nd Test - Day 3 - 29 Nov 2026 [TAM] - India Tour of New Zealand 2026",
+      "category": "sonyliv-Cricket",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",
+      "tvg_id": "",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795959843~acl=/*~id=12563722345694017422565537914015~hmac=d79dd7cd339a58043647a8750c61467744335a53aaf91b0223b45682de8f7e1d",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "2nd Test - Day 3 - 29 Nov 2026 [TEL] - India Tour of New Zealand 2026",
+      "category": "sonyliv-Cricket",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",
+      "tvg_id": "",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2811/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795959843~acl=/*~id=12563722345694017422565537914015~hmac=d79dd7cd339a58043647a8750c61467744335a53aaf91b0223b45682de8f7e1d",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "2nd Test - Day 3 - 29 Nov 2026 [KAN] - India Tour of New Zealand 2026",
+      "category": "sonyliv-Cricket",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",
+      "tvg_id": "",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795959843~acl=/*~id=12563722345694017422565537914015~hmac=d79dd7cd339a58043647a8750c61467744335a53aaf91b0223b45682de8f7e1d",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "BMW Australian PGA Championship - Day 4 - 29 Nov 2026 [ENG] - DP World Tour",
+      "category": "sonyliv-Golf",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029986/1795622273055554_DP_World_Tour_BMW_PGA_day4_landscape_thumb.jpg",
+      "tvg_id": "",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795959843~acl=/*~id=12563722345694017422565537914015~hmac=d79dd7cd339a58043647a8750c61467744335a53aaf91b0223b45682de8f7e1d",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
     {
       "name": "Star Plus HD",
       "category": "Entertainment",
@@ -18520,7 +18580,7 @@
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_MP_Chattisgarh/dash/Zee_MP_Chattisgarh.mpd",
       "clearkey": {
         "keyId": "bcda6062ff7848dc8f1cf322bd65f399",
-        "key": "30b7b28f0ea5dc33e8816c7911db30da"
+        "key": "5584aa963c8d84f0a005b33aac1a3ec9"
       }
     },
     {
@@ -18704,6 +18764,16 @@
         "keyId": "c795c2252d3a4c7e850916039e2a8ff7",
         "key": "27e5ca3a574b5e59de64155169b2ed60"
       }
+    },
+    {
+      "name": "ENG | Perth Scorchers Women Vs Brisbane Heat Women",
+      "category": "Cricket",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4250425_53125_BH-W_PS-W_fc-web_1793352701220.jpg",
+      "tvg_id": "4250425",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4250425_english_hls_4181f82a7a56381_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
     }
   ]
 }
