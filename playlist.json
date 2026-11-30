@@ -1,7 +1,57 @@
 {
   "name": "SDTV LIVE",
-  "total": 1525,
+  "total": 1527,
   "channels": [
+    {
+      "name": "2nd Test - Day 4 - 30 Nov 2026 [ENG] - India Tour of New Zealand 2026",
+      "category": "sonyliv-Cricket",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg",
+      "tvg_id": "",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796041319~acl=/*~id=45316282192852501999379554301603~hmac=bb4e93c24272bc6930257f9fe6ae40e623407312b64fbbdc15bc20c71bd779ed",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "2nd Test - Day 4 - 30 Nov 2026 [HIN] - India Tour of New Zealand 2026",
+      "category": "sonyliv-Cricket",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg",
+      "tvg_id": "",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796041319~acl=/*~id=45316282192852501999379554301603~hmac=bb4e93c24272bc6930257f9fe6ae40e623407312b64fbbdc15bc20c71bd779ed",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "2nd Test - Day 4 - 30 Nov 2026 [TAM] - India Tour of New Zealand 2026",
+      "category": "sonyliv-Cricket",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg",
+      "tvg_id": "",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796041319~acl=/*~id=45316282192852501999379554301603~hmac=bb4e93c24272bc6930257f9fe6ae40e623407312b64fbbdc15bc20c71bd779ed",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "2nd Test - Day 4 - 30 Nov 2026 [TEL] - India Tour of New Zealand 2026",
+      "category": "sonyliv-Cricket",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg",
+      "tvg_id": "",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796041319~acl=/*~id=45316282192852501999379554301603~hmac=bb4e93c24272bc6930257f9fe6ae40e623407312b64fbbdc15bc20c71bd779ed",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "2nd Test - Day 4 - 30 Nov 2026 [KAN] - India Tour of New Zealand 2026",
+      "category": "sonyliv-Cricket",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg",
+      "tvg_id": "",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796041319~acl=/*~id=45316282192852501999379554301603~hmac=bb4e93c24272bc6930257f9fe6ae40e623407312b64fbbdc15bc20c71bd779ed",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
     {
       "name": "Star Plus HD",
       "category": "Entertainment",
@@ -18704,36 +18754,6 @@
         "keyId": "bf7586ab83c747fbad5f4087cf5e755e",
         "key": "4ba7949e669be4ec70da28300bd6c162"
       }
-    },
-    {
-      "name": "ENG | Desert Vipers Vs Gulf Giants",
-      "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251060_53162_DV_GG_FC-APP.jpg",
-      "tvg_id": "4251060",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251060_english_hls_019900125550056_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Fim Awards Ceremony",
-      "category": "MotoGP",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/Moto-GP-Valencia_Web.jpg",
-      "tvg_id": "4251311",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251311_english_hls_7a5520d98854349_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Bos Vs Ny",
-      "category": "Golf",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/5_web.png",
-      "tvg_id": "4250616",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4250616_english_hls_4cb86bad5368821_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
     }
   ]
 }
