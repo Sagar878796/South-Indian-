@@ -1,13 +1,43 @@
 {
   "name": "SDTV LIVE",
-  "total": 1522,
+  "total": 1529,
   "channels": [
     {
-      "name": "Capital.com Australian Open - Day 4 - 6 Dec 2026 [ENG] - DP World Tour",
-      "category": "sonyliv-Golf",
-      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030430/1796113978639310_DP-World_27_Australian-Open_Day-4_landscape_thumb.jpg",
+      "name": "NorthEast United FC vs Chennaiyin FC - 6 Dec 2026 [ENG] - MG Indian Super League 2026-27",
+      "category": "sonyliv-Football",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030264/1795893981348109_ISL_NorthEast_United_vs_Chennaiyin_live_landscape_thumb.jpg",
       "tvg_id": "",
-      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Cap0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796576096~acl=/*~id=92788140926168433665166151220375~hmac=57e423d91505243e0c21257c206a5781ba513d7aadaca40a5883c81a3fc8fb56",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022316/Footlive0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796610027~acl=/*~id=68245139692973360508545934626506~hmac=d5f95a6f98ab97d769cfffd31c9c3171b30f35afc97f041e98bbacaab9bdac61",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "NorthEast United FC vs Chennaiyin FC - 6 Dec 2026 [HIN] - MG Indian Super League 2026-27",
+      "category": "sonyliv-Football",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030264/1795893981348109_ISL_NorthEast_United_vs_Chennaiyin_live_landscape_thumb.jpg",
+      "tvg_id": "",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022320/Footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796610027~acl=/*~id=68245139692973360508545934626506~hmac=d5f95a6f98ab97d769cfffd31c9c3171b30f35afc97f041e98bbacaab9bdac61",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "NorthEast United FC vs Chennaiyin FC - 6 Dec 2026 [TAM] - MG Indian Super League 2026-27",
+      "category": "sonyliv-Football",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030264/1795893981348109_ISL_NorthEast_United_vs_Chennaiyin_live_landscape_thumb.jpg",
+      "tvg_id": "",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/Footlive0612/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796610027~acl=/*~id=68245139692973360508545934626506~hmac=d5f95a6f98ab97d769cfffd31c9c3171b30f35afc97f041e98bbacaab9bdac61",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "Nedbank Golf Challenge - Day 4 - 6 Dec 2026 [ENG] - DP World Tour",
+      "category": "sonyliv-Golf",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611721532195_DP-World_27_Nedbank-Golf-Challenge_Day4_landscape_thumb.jpg",
+      "tvg_id": "",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796610027~acl=/*~id=68245139692973360508545934626506~hmac=d5f95a6f98ab97d769cfffd31c9c3171b30f35afc97f041e98bbacaab9bdac61",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -10631,8 +10661,8 @@
       "type": "mpd",
       "mpd_url": "https://jiotvmblive.cdn.jio.com/bpk-tv/YRF_Music_MOB/WDVLive/index.mpd",
       "clearkey": {
-        "keyId": "bc1fc677aac354d7ad95625feaa6860d",
-        "key": "f2b14b0de7761859e9a3caa196b6c239"
+        "keyId": "d6384f7cd6965eeca403378cfb9c7dba",
+        "key": "4672cfc8ba1e64bd5669f5aa95b4ee3c,1888bc2a4b5d5bee93bedbb2b4c282e0:25ad1d35a0fad8bf227ff463ef663b2c"
       }
     },
     {
@@ -18842,24 +18872,73 @@
       }
     },
     {
-      "name": "ENG | Nepal Vs Uganda",
+      "name": "ENG | Sharjah Warriorz Vs Mi Emirates",
       "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251178_53172_NEP_UGA_FC-App.png",
-      "tvg_id": "4251178",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251178_english_hls_6d0e32247a56446_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251068_53162_MIE_SW_FC-APP.jpg",
+      "tvg_id": "4251068",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251068_english_hls_d697d6477b3740_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
     },
     {
-      "name": "ENG | Namibia Vs Italy",
+      "name": "ENG | Muscat Thunderers Vs Yalla Shabab Giants",
       "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251179_53172_ITA_NAM_FC-App.png",
-      "tvg_id": "4251179",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251179_english_hls_b2f97eedc983853_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251093_53163_MUT_YSG_fc-App.jpg",
+      "tvg_id": "4251093",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251093_english_hls_0d7257c7fa32817_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
+    },
+    {
+      "name": "ENG | Desert Vipers Vs Dubai Capitals",
+      "category": "Cricket",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251069_53162_DV_DC_FC-APP.jpg",
+      "tvg_id": "4251069",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251069_english_hls_6f109413f571623_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "[DRM] ENG | Ca Osasuna Vs Elche Cf",
+      "category": "Football",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4247717_53004_OSN_ELC_FC-App.png",
+      "tvg_id": "4247717",
+      "url": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247717_english_277816/ad-drm-h264/master.mpd",
+      "type": "mpd",
+      "mpd_url": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247717_english_277816/ad-drm-h264/master.mpd",
+      "clearkey": {
+        "keyId": "{\"keys\"",
+        "key": "[{\"k\":\"MsjcB-XeVnEKfFtpL7phjQ\",\"kid\":\"PwsSE5p_NmO640KZ4WFtWQ\",\"kty\":\"oct\"}],\"type\":\"temporary\"}"
+      }
+    },
+    {
+      "name": "[DRM] ENG | Race",
+      "category": "Formula 1",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png",
+      "tvg_id": "139531",
+      "url": "https://in-mc-flive.fancode.com/mumbai/139531_english_dash_95725_1drmta-di_h264/index.mpd",
+      "type": "mpd",
+      "mpd_url": "https://in-mc-flive.fancode.com/mumbai/139531_english_dash_95725_1drmta-di_h264/index.mpd",
+      "clearkey": {
+        "keyId": "{\"keys\"",
+        "key": "[{\"k\":\"xXEG9J3uQIYoywzdLrsXjQ\",\"kid\":\"UwtdA9e_Qm2R_bdEVbBeWw\",\"kty\":\"oct\"}],\"type\":\"temporary\"}"
+      }
+    },
+    {
+      "name": "[DRM] HIN | Race",
+      "category": "Formula 1",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png",
+      "tvg_id": "139531",
+      "url": "https://in-mc-flive.fancode.com/mumbai/139531_hindi_dash_64055_1drmta-di_h264/index.mpd",
+      "type": "mpd",
+      "mpd_url": "https://in-mc-flive.fancode.com/mumbai/139531_hindi_dash_64055_1drmta-di_h264/index.mpd",
+      "clearkey": {
+        "keyId": "{\"keys\"",
+        "key": "[{\"k\":\"N8SvaX0rCdo2YJ4Ibxu4sQ\",\"kid\":\"vycRbEjoRuGKogyhlTINhg\",\"kty\":\"oct\"}],\"type\":\"temporary\"}"
+      }
     }
   ]
 }
