@@ -3,26 +3,6 @@
   "total": 1459,
   "channels": [
     {
-      "name": "Napoli vs Club Brugge - 8 Dec 2026 [ENG] - UEFA Youth League 2026-27",
-      "category": "sonyliv-Football",
-      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030325/1796011736548475_UYL26_MD6_Napoli_vs_Club_Brugge_landscape_thumb.jpg",
-      "tvg_id": "",
-      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796784390~acl=/*~id=18787284731624210189906617246230~hmac=2bf3180796eb1e45cf70925632ad6a24acc5509fbfbaf5bb5bb77bb12c4f11cf",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "Bayern Munich vs SK Slavia Praha - 8 Dec 2026 [ENG] - UEFA Youth League 2026-27",
-      "category": "sonyliv-Football",
-      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796012722659384_UYL26_MD6_Bayern_vs_SK_Slavia_Praha_landscape_thumb.jpg",
-      "tvg_id": "",
-      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796784390~acl=/*~id=18787284731624210189906617246230~hmac=2bf3180796eb1e45cf70925632ad6a24acc5509fbfbaf5bb5bb77bb12c4f11cf",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
       "name": "Star Gold HD",
       "category": "Movies",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_HD.png",
@@ -18099,11 +18079,31 @@
       "clearkey": null
     },
     {
-      "name": "ENG | Dubai Capitals Vs Sharjah Warriorz",
+      "name": "ENG | Pakistan Women Vs West Indies Women",
       "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251071_53162_DC_SW_FC-APP.jpg",
-      "tvg_id": "4251071",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251071_english_hls_baa49ca01799544_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/ahahah_1796392308621.png",
+      "tvg_id": "4251260",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251260_english_hls_d44875cc049423_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "ENG | China Women Vs Great Britain Women",
+      "category": "Hockey",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251420_53183_CHN-W_GBR-W_FC-App.jpg",
+      "tvg_id": "4251420",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251420_english_hls_b98823703266722_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "ENG | Ny Vs Atl",
+      "category": "Golf",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/9_web.png",
+      "tvg_id": "4250620",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4250620_english_hls_af8479de1f94609_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
