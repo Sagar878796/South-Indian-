@@ -1,27 +1,7 @@
 {
   "name": "SDTV LIVE",
-  "total": 1530,
+  "total": 1523,
   "channels": [
-    {
-      "name": "Indonesia vs Thailand - 13 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026",
-      "category": "sonyliv-Cricket",
-      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030976/1796986346126592_AWCU19_13Dec_Indonesia_vs_Thailand_live_landscape_thumb.jpg",
-      "tvg_id": "",
-      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094589/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797191223~acl=/*~id=56486713834772330711094139645221~hmac=6bf82dde051d0916328d0ca6203bf65d6f0ca1cae7e626fec5ac4ad54444ca44",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "AfrAsia Bank Mauritius Open - Day 4 - 13 Dec 2026 [ENG] - DP World Tour",
-      "category": "sonyliv-Golf",
-      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117693695905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day4_landscape_thumb.jpg",
-      "tvg_id": "",
-      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797191223~acl=/*~id=56486713834772330711094139645221~hmac=6bf82dde051d0916328d0ca6203bf65d6f0ca1cae7e626fec5ac4ad54444ca44",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
     {
       "name": "Star Gold HD",
       "category": "Movies",
@@ -222,7 +202,7 @@
       "category": "Movies",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/b4u_movies.png",
       "tvg_id": "182",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/b4u_movies/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/b4u_movies/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -304,7 +284,7 @@
       "category": "Movies",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/B4U_Kadak.png",
       "tvg_id": "1295",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/b4u_kadak/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/b4u_kadak/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -439,7 +419,7 @@
       "category": "Movies",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/smrbol.png",
       "tvg_id": "3075",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/smrbol/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/smrbol/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -475,7 +455,7 @@
       "category": "Movies",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/blyflx.png",
       "tvg_id": "3336",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/blyflx/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/blyflx/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -1019,7 +999,7 @@
       "category": "Entertainment",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Gangaur.png",
       "tvg_id": "2077",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Gangaur/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Gangaur/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -1078,7 +1058,7 @@
       "category": "Entertainment",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/bollywoodmasala.png",
       "tvg_id": "3029",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/bollywoodmasala/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/bollywoodmasala/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -1348,7 +1328,7 @@
       "category": "Kids",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/greengold.png",
       "tvg_id": "3467",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/greengold/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/greengold/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -1384,7 +1364,7 @@
       "category": "Music",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/B4U_Music.png",
       "tvg_id": "183",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/b4u_music/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/b4u_music/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -1407,7 +1387,7 @@
       "category": "Music",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/9XJalwa.png",
       "tvg_id": "440",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/9XJalwa/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/9XJalwa/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -1430,7 +1410,7 @@
       "category": "Music",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/9xm.png",
       "tvg_id": "587",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/9xm/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/9xm/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -1606,7 +1586,7 @@
       "category": "Music",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/smrfgn.png",
       "tvg_id": "3074",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/smrfgn/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/smrfgn/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -2391,7 +2371,7 @@
       "category": "News",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Headlines_Tripura.png",
       "tvg_id": "1246",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/headlinestripura/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/headlinestripura/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -2641,7 +2621,7 @@
       "category": "News",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/abstarnews.png",
       "tvg_id": "1553",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/abstarnews/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/abstarnews/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -2960,7 +2940,7 @@
       "category": "News",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/in24news.png",
       "tvg_id": "2005",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/in24news/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/in24news/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -3489,7 +3469,7 @@
       "category": "News",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/tnpnews.png",
       "tvg_id": "3053",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/tnpnews/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/tnpnews/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -3590,7 +3570,7 @@
       "category": "News",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/kbcnews.png",
       "tvg_id": "3090",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/kbcnews/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/kbcnews/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -3649,7 +3629,7 @@
       "category": "News",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/mahuakhabar.png",
       "tvg_id": "3282",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/mahuakhabar/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/mahuakhabar/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -3724,7 +3704,7 @@
       "category": "News",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/p18news.png",
       "tvg_id": "3386",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/p18news/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/p18news/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -3734,7 +3714,7 @@
       "category": "News",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/nationnews.png",
       "tvg_id": "3438",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/nationnews/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/nationnews/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -5030,7 +5010,7 @@
       "category": "Infotainment",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Inwild.png",
       "tvg_id": "3389",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Inwild/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Inwild/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -5157,7 +5137,7 @@
       "category": "Lifestyle",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Intravel.png",
       "tvg_id": "3392",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Intravel/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Intravel/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -5388,7 +5368,7 @@
       "category": "Devotional",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/swarshreejio.png",
       "tvg_id": "887",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/swarshreejio/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/swarshreejio/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -5476,7 +5456,7 @@
       "category": "Devotional",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/nimbarktv.png",
       "tvg_id": "1224",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/nimbarktv/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/nimbarktv/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -5551,7 +5531,7 @@
       "category": "Devotional",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/sanatan.png",
       "tvg_id": "1554",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/sanatan/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/sanatan/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -5639,7 +5619,7 @@
       "category": "Devotional",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/adhyatmatv.png",
       "tvg_id": "1901",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/adhyatmatv/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/adhyatmatv/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -8143,7 +8123,7 @@
       "category": "English",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/naturescape-a003s-dhaka.png",
       "tvg_id": "3285",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/naturescape-a003s-dhaka/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/naturescape-a003s-dhaka/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -8387,7 +8367,7 @@
       "category": "Marathi",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/9xjhakaas.png",
       "tvg_id": "441",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/9xjhakaas/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/9xjhakaas/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -8583,7 +8563,7 @@
       "category": "Marathi",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/topnewsmarathi.png",
       "tvg_id": "1972",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/topnewsmarathi/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/topnewsmarathi/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -8626,7 +8606,7 @@
       "category": "Marathi",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/newsmarathi.png",
       "tvg_id": "3179",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/newsmarathi/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/newsmarathi/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -10512,7 +10492,7 @@
       "category": "Gujarati",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/shikshatvhd.png",
       "tvg_id": "1454",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/shikshatvhd/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/shikshatvhd/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -12184,7 +12164,7 @@
       "category": "Bengali",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/24hourstv.png",
       "tvg_id": "1725",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/24hourstv/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/24hourstv/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -12220,7 +12200,7 @@
       "category": "Bengali",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/raatdinbangla.png",
       "tvg_id": "2027",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/raatdinbangla/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/raatdinbangla/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -12370,7 +12350,7 @@
       "category": "Bengali",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/zillarbarta.png",
       "tvg_id": "3317",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/zillarbarta/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/zillarbarta/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -12380,7 +12360,7 @@
       "category": "Bengali",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/zbmusic.png",
       "tvg_id": "3319",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/zbmusic/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/zbmusic/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -12390,7 +12370,7 @@
       "category": "Bengali",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/zbbhakti.png",
       "tvg_id": "3320",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/zbbhakti/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/zbbhakti/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -12400,7 +12380,7 @@
       "category": "Bengali",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/zbcatun.png",
       "tvg_id": "3321",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/zbcatun/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/zbcatun/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -12410,7 +12390,7 @@
       "category": "Bengali",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZBCINEMA.png",
       "tvg_id": "3322",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/ZBCINEMA/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/ZBCINEMA/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -12420,7 +12400,7 @@
       "category": "Bengali",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/sailendar.png",
       "tvg_id": "3331",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/sailendar/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/sailendar/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -12469,7 +12449,7 @@
       "category": "Bengali",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Cine_Jomjomat.png",
       "tvg_id": "3518",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Cine_Jomjomat/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Cine_Jomjomat/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -13006,7 +12986,7 @@
       "category": "Kannada",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/janataanews.png",
       "tvg_id": "3352",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/janataanews/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/janataanews/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -13172,7 +13152,7 @@
       "category": "Punjabi",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/9xTashan.png",
       "tvg_id": "732",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/9xTashan/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/9xTashan/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -13247,7 +13227,7 @@
       "category": "Punjabi",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/livesamacharbharat.png",
       "tvg_id": "951",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/livesamacharbharat/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/livesamacharbharat/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -13257,7 +13237,7 @@
       "category": "Punjabi",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/garvgurbani.png",
       "tvg_id": "952",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/garvgurbani/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/garvgurbani/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -13479,7 +13459,7 @@
       "category": "Punjabi",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Global_Punjab.png",
       "tvg_id": "2019",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/globalpunjab/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/globalpunjab/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -13538,7 +13518,7 @@
       "category": "Punjabi",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Sikh_Ratnavali.png",
       "tvg_id": "2754",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/SikhRatnavali/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/SikhRatnavali/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -13968,7 +13948,7 @@
       "category": "Urdu",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/annnewssrt.png",
       "tvg_id": "1699",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/annnews/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/annnews/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14443,7 +14423,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/bhakhtisiri.png",
       "tvg_id": "3107",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/bhakthisiri/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/bhakthisiri/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14492,7 +14472,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/sanatv.png",
       "tvg_id": "3201",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/sanatv/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/sanatv/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14502,7 +14482,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/unmute.png",
       "tvg_id": "3253",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/unmute/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/unmute/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14512,7 +14492,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/p_pktflm.png",
       "tvg_id": "3259",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/p_pktflm/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/p_pktflm/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14522,7 +14502,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/zenlife-zen001-seoul.png",
       "tvg_id": "3286",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/zenlife-zen001-seoul/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/zenlife-zen001-seoul/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14532,7 +14512,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/holidayscapes.png",
       "tvg_id": "3287",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/holidayscapes/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/holidayscapes/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14542,7 +14522,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/cmusic-cme004-dhaka.png",
       "tvg_id": "3288",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/cmusic-cme004-dhaka/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/cmusic-cme004-dhaka/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14552,7 +14532,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/qello-qello001-dhaka.png",
       "tvg_id": "3289",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/qello-qello001-dhaka/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/qello-qello001-dhaka/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14562,7 +14542,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/djazz-djaads-dhaka.png",
       "tvg_id": "3290",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/djazz-djaads-dhaka/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/djazz-djaads-dhaka/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14572,7 +14552,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/tsatnipuna.png",
       "tvg_id": "3302",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/tsatnipuna/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/tsatnipuna/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14582,7 +14562,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/tsatvidya.png",
       "tvg_id": "3304",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/tsatvidya/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/tsatvidya/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14605,7 +14585,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ose-122ads-montreal.png",
       "tvg_id": "3323",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/ose-122ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/ose-122ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14615,7 +14595,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ose-317ads-montreal.png",
       "tvg_id": "3324",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/ose-317ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/ose-317ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14625,7 +14605,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ose-137ads-montreal.png",
       "tvg_id": "3325",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/ose-137ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/ose-137ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14635,7 +14615,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ose-232ads-montreal.png",
       "tvg_id": "3327",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/ose-232ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/ose-232ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14645,7 +14625,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/aagaaztimes.png",
       "tvg_id": "3328",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/aagaaztimes/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/aagaaztimes/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14655,7 +14635,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Mirror_Media.png",
       "tvg_id": "3329",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/mirrormedia/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/mirrormedia/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14678,7 +14658,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/blygld.png",
       "tvg_id": "3338",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/blygld/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/blygld/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14688,7 +14668,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/blyrag.png",
       "tvg_id": "3343",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/blyrag/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/blyrag/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14698,7 +14678,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/p_supjio.png",
       "tvg_id": "3345",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/p_supjio/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/p_supjio/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14708,7 +14688,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Yahoo_Finance.png",
       "tvg_id": "3346",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Yahoo_Finance/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Yahoo_Finance/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14744,7 +14724,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/suriyantvtamil.png",
       "tvg_id": "3356",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/suriyantvtamil/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/suriyantvtamil/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14754,7 +14734,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/dharshantvtamil.png",
       "tvg_id": "3357",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/dharshantvtamil/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/dharshantvtamil/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14764,7 +14744,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/aanadhamtvtamil.png",
       "tvg_id": "3358",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/aanadhamtvtamil/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/aanadhamtvtamil/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14774,7 +14754,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/sanaplus.png",
       "tvg_id": "3359",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/sanaplus/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/sanaplus/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14784,7 +14764,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/subintvtamil.png",
       "tvg_id": "3360",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/subintvtamil/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/subintvtamil/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14859,7 +14839,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ntvtamil.png",
       "tvg_id": "3393",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/ntvtamil/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/ntvtamil/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14869,7 +14849,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/suryatvtamil.png",
       "tvg_id": "3394",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/suryatvtamil/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/suryatvtamil/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14879,7 +14859,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/aryatvtamil.png",
       "tvg_id": "3395",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/aryatvtamil/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/aryatvtamil/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14889,7 +14869,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/utvtamil.png",
       "tvg_id": "3396",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/utvtamil/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/utvtamil/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14899,7 +14879,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Swastik_Stories.png",
       "tvg_id": "3401",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Swastik_Stories/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Swastik_Stories/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14922,7 +14902,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/metrotv.png",
       "tvg_id": "3406",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/metrotv/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/metrotv/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14932,7 +14912,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/rojatv.png",
       "tvg_id": "3409",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/rojatv/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/rojatv/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14942,7 +14922,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/rojamovies.png",
       "tvg_id": "3417",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/rojamovies/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/rojamovies/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14952,7 +14932,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/npnhm84gz9.png",
       "tvg_id": "3440",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/npnhm84gz9/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/npnhm84gz9/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14962,7 +14942,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/raatdintripura.png",
       "tvg_id": "3443",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/raatdintripura/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/raatdintripura/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14972,7 +14952,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/swastiktv.png",
       "tvg_id": "3459",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/swastiktv/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/swastiktv/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -14982,7 +14962,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/nsc9.png",
       "tvg_id": "3469",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/nsc9/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/nsc9/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -15018,7 +14998,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ose-101ads-montreal.png",
       "tvg_id": "3478",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/ose-101ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/ose-101ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -15028,7 +15008,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ose-155ads-montreal.png",
       "tvg_id": "3479",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/ose-155ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/ose-155ads-montreal/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -15038,7 +15018,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/cozycafe-400ads_cafe001-tokyo.png",
       "tvg_id": "3481",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/cozycafe-400ads_cafe001-tokyo/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/cozycafe-400ads_cafe001-tokyo/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -15048,7 +15028,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/amarujala.png",
       "tvg_id": "3483",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/amarujala/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/amarujala/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -15071,7 +15051,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/alrght.png",
       "tvg_id": "3492",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/alrght/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/alrght/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -15133,7 +15113,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/rmaxx.png",
       "tvg_id": "3504",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/rmaxx/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/rmaxx/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -15169,7 +15149,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/amg02159c11.png",
       "tvg_id": "3524",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/amg02159c11/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/amg02159c11/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -15192,7 +15172,7 @@
       "category": "Unknown",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/4sites.png",
       "tvg_id": "3529",
-      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/4sites/HLSPartner/index.m3u8?__hdnea__=st=1797101899~exp=1797188299~acl=/*~hmac=b2a7925c25789a168a9a6b4f0932e248749fb1eb85a362661a874e9e116d53ec",
+      "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/4sites/HLSPartner/index.m3u8?__hdnea__=st=1797154255~exp=1797240655~acl=/*~hmac=1e457800122dabc9dcad8060f288cc573dbe2c8e27106ec86d36a645135432ba",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -18446,7 +18426,7 @@
     {
       "name": "Wion",
       "category": "News",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/11d3678b209d426688a88adc01830f1d/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/938610751fea47dbbaa97beae47fdc12/version/0",
       "tvg_id": "9487082",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Wion/dash/Wion.mpd",
       "type": "mpd",
@@ -18886,81 +18866,37 @@
       }
     },
     {
-      "name": "ENG | Uganda Vs Kuwait",
-      "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251188_53172_UGA_KUW_FC-App.png",
-      "tvg_id": "4251188",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251188_english_hls_34b7b760813441_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Italy Vs United Arab Emirates",
-      "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251189_53172_UAE_ITA_FC-App.png",
-      "tvg_id": "4251189",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251189_english_hls_46393ef5dc78778_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Chennai Kings Vs Bengaluru Thunders",
-      "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
-      "tvg_id": "4251571",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251571_english_hls_4b9e0ef7b954769_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Majees Titans Vs Yalla Shabab Giants",
-      "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251100_53163_MAT_YSG_fc-App.jpg",
-      "tvg_id": "4251100",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251100_english_hls_ca0babcf4120379_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Bahrain Vs Nepal A",
-      "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251323_53177_BRN_NEP-A_fc-web.jpg",
-      "tvg_id": "4251331",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251331_english_hls_c169d4677f32219_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Finals",
-      "category": "Badminton",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png",
-      "tvg_id": "4251347",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251347_english_hls_4b0ed6241b36070_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Western Sydney Wanderers Vs Wellington Phoenix",
+      "name": "[DRM] ENG | Real Sociedad Vs Getafe Cf",
       "category": "Football",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249873_53101_SYW_WEL_fc-Web_1792223292632.jpg",
-      "tvg_id": "4249873",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4249873_english_hls_a5616f098a90989_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4247724_53004_RS_GEF_FC-App.png",
+      "tvg_id": "4247724",
+      "url": "https://in-mc-flive.fancode.com/mumbai/4247724_english_dash_69230_1drmta-di_h264/index.mpd",
+      "type": "mpd",
+      "mpd_url": "https://in-mc-flive.fancode.com/mumbai/4247724_english_dash_69230_1drmta-di_h264/index.mpd",
+      "clearkey": {
+        "keyId": "{\"keys\"",
+        "key": "[{\"k\":\"c-rAxBf4-5OBdLSzytkQAQ\",\"kid\":\"y7Btk5XWTJ-_hxdfJw7J6g\",\"kty\":\"oct\"}],\"type\":\"temporary\"}"
+      }
     },
     {
-      "name": "ENG | Ctr Jk Tyre Incrc",
-      "category": "Motorsports",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/JK-Tyre_fc-web_1796994868748.jpg",
-      "tvg_id": "4251348",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251348_english_hls_744230c64c6486_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "name": "[DRM] ENG | Real Madrid Vs Ca Osasuna",
+      "category": "Football",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4247725_53004_RM_OSN_FC-App.png",
+      "tvg_id": "4247725",
+      "url": "https://in-mc-flive.fancode.com/mumbai/4247725_english_dash_43340_1drmta-di_h264/index.mpd",
+      "type": "mpd",
+      "mpd_url": "https://in-mc-flive.fancode.com/mumbai/4247725_english_dash_43340_1drmta-di_h264/index.mpd",
+      "clearkey": {
+        "keyId": "{\"keys\"",
+        "key": "[{\"k\":\"t5QUji-71_dWXAmEOrT5qA\",\"kid\":\"Co1sGm-9QY6z5W-kF-Lm3g\",\"kty\":\"oct\"}],\"type\":\"temporary\"}"
+      }
+    },
+    {
+      "name": "ENG | Day 3   World Feed",
+      "category": "Golf",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg",
+      "tvg_id": "4250894",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4250894_english_hls_1a286f23b088051_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
