@@ -1,6 +1,6 @@
 {
   "name": "SDTV LIVE",
-  "total": 1627,
+  "total": 1615,
   "channels": [
     {
       "name": "Star Gold HD",
@@ -19968,131 +19968,11 @@
       }
     },
     {
-      "name": "ENG | Roma Women Vs Real Madrid Women",
-      "category": "Football",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249513_53078_ROM-W_RM-W_fc-web.jpg",
-      "tvg_id": "4249513",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4249513_english_hls_1b79a8207f47444_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Bayern Munich Women Vs Barcelona Women",
-      "category": "Football",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249514_53078_BAY-W_BAR-W_fc-web.jpg",
-      "tvg_id": "4249514",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4249514_english_hls_6a607f00dd60635_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Inter Women Vs Arsenal Women",
-      "category": "Football",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249515_53078_INT-W_ARS-W_fc-web.jpg",
-      "tvg_id": "4249515",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4249515_english_hls_1b4394ee6738012_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Hb Køge Women Vs Benfica Women",
-      "category": "Football",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249516_53078_KOG-W_BEN-W_fc-web.jpg",
-      "tvg_id": "4249516",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4249516_english_hls_e25ffed69388766_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Manchester City Women Vs Austria Wien Women",
-      "category": "Football",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249517_53078_MCI-W_AW-W_fc-web.jpg",
-      "tvg_id": "4249517",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4249517_english_hls_b7bc12000414225_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Oud Heverlee Leuven Women Vs Chelsea F.c. Women",
-      "category": "Football",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249518_53078_OHL-W_CHE-W_fc-web.jpg",
-      "tvg_id": "4249518",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4249518_english_hls_13ac4292a570607_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Ol Lyonnes Vs Bk Häcken Women",
-      "category": "Football",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249519_53078_OLY-W_BKH-W_fc-web.jpg",
-      "tvg_id": "4249519",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4249519_english_hls_7e85b30b0025415_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Paris Saint Germain Women Vs Juventus Women",
-      "category": "Football",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249520_53078_PSG-W_JUV-W_fc-web.jpg",
-      "tvg_id": "4249520",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4249520_english_hls_c50c1a764932351_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Servette Women Vs Paris Fc Women",
-      "category": "Football",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249521_53078_SVT-W_PFC-W_fc-web.jpg",
-      "tvg_id": "4249521",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4249521_english_hls_c73a05934068091_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Mirandés Vs Deportivo De La Coruna",
-      "category": "Football",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251500_53185_MIR_COR_FC-App.png",
-      "tvg_id": "4251500",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251500_english_hls_ba57a5b51e84659_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Arosa Sc Vs Atletico De Madrid",
-      "category": "Football",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251501_53185_ASC_ATM_FC-App.png",
-      "tvg_id": "4251501",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251501_english_hls_db3544ac9493157_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Rayo Majadahonda Vs Ca Osasuna",
-      "category": "Football",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251502_53185_RAM_OSN_FC-App.png",
-      "tvg_id": "4251502",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251502_english_hls_f9aabc8e8890808_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Ue Sant Andreu Vs Valencia Cf",
-      "category": "Football",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251503_53185_UES_VAL_FC-App.png",
-      "tvg_id": "4251503",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251503_english_hls_6a7d00d0a677345_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "name": "ENG | New Zealand Vs Australia",
+      "category": "Cricket",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
+      "tvg_id": "4250960",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d11895_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
