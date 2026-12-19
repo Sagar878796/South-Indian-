@@ -1,6 +1,6 @@
 {
   "name": "SDTV LIVE",
-  "total": 1474,
+  "total": 1473,
   "channels": [
     {
       "name": "Zee Cinema HD",
@@ -18226,16 +18226,6 @@
       }
     },
     {
-      "name": "ENG | Ca Osasuna Vs Villarreal Cf",
-      "category": "Football",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4247737_53004_OSN_VIL_FC-App.png",
-      "tvg_id": "4247737",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4247737_english_hls_c1eb8c291e96953_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
       "name": "ENG | Fc Barcelona Vs Real Sociedad",
       "category": "Football",
       "logo": "https://www.fancode.com/skillup-uploads/cms-media/4247730_53004_BAR_RS_FC-App.png",
@@ -18246,11 +18236,11 @@
       "clearkey": null
     },
     {
-      "name": "ENG | Spain Vs Germany",
-      "category": "Hockey",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
-      "tvg_id": "4251363",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251363_english_hls_0fad6e43e031880_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "name": "ENG | Almería Vs Real Valladolid",
+      "category": "Football",
+      "logo": "https://images.fancode.com/aig/match/v1797164445582/4251622_CASACARDS_SPORTY_APP.png",
+      "tvg_id": "4251622",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251622_english_hls_6f31a05afb8996_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
