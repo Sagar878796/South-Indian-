@@ -1,7 +1,57 @@
 {
   "name": "SDTV LIVE",
-  "total": 1471,
+  "total": 1485,
   "channels": [
+    {
+      "name": "Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [ENG] - MG Indian Super League 2026-27",
+      "category": "sonyliv-Football",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg",
+      "tvg_id": "",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797815838~acl=/*~id=92259109961826179103202741405227~hmac=1ca8c352950f08276c17f708c4d9a61bad9d2cecc8342745dd8c8fa1d7d9565e",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [HIN] - MG Indian Super League 2026-27",
+      "category": "sonyliv-Football",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg",
+      "tvg_id": "",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797815838~acl=/*~id=92259109961826179103202741405227~hmac=1ca8c352950f08276c17f708c4d9a61bad9d2cecc8342745dd8c8fa1d7d9565e",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "Odisha FC vs Kerala Blasters FC - 20 Dec 2026 [ENG] - MG Indian Super League 2026-27",
+      "category": "sonyliv-Football",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg",
+      "tvg_id": "",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797815838~acl=/*~id=92259109961826179103202741405227~hmac=1ca8c352950f08276c17f708c4d9a61bad9d2cecc8342745dd8c8fa1d7d9565e",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "Odisha FC vs Kerala Blasters FC - 20 Dec 2026 [HIN] - MG Indian Super League 2026-27",
+      "category": "sonyliv-Football",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg",
+      "tvg_id": "",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797815838~acl=/*~id=92259109961826179103202741405227~hmac=1ca8c352950f08276c17f708c4d9a61bad9d2cecc8342745dd8c8fa1d7d9565e",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "Odisha FC vs Kerala Blasters FC - 20 Dec 2026 [MAL] - MG Indian Super League 2026-27",
+      "category": "sonyliv-Football",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg",
+      "tvg_id": "",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive2012/MAL/std_lrh-800300010.m3u8?hdnea=exp=1797815838~acl=/*~id=92259109961826179103202741405227~hmac=1ca8c352950f08276c17f708c4d9a61bad9d2cecc8342745dd8c8fa1d7d9565e",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
     {
       "name": "Zee Cinema HD",
       "category": "Movies",
@@ -17916,7 +17966,7 @@
     {
       "name": "Zee Biskope",
       "category": "Entertainment",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/bb424c74bfd54392a86b4a343996b6d5/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/097a839840ae4dd3acde3233b9a05a78/version/0",
       "tvg_id": "9624887",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Biskope/dash/Zee_Biskope.mpd",
       "type": "mpd",
@@ -18079,7 +18129,7 @@
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Power/dash/Zee_Power.mpd",
       "clearkey": {
         "keyId": "572229cfa2894539981acf095c483604",
-        "key": "28d1b3f29968b6afbdc6bb9f345b0120"
+        "key": "7325f6ca0582f4cb4821da76007dde5d"
       }
     },
     {
@@ -18224,6 +18274,96 @@
         "keyId": "a67982f264b84441a99741cbe97097f2",
         "key": "143cfa0b95c35a02e773c946997dc07f"
       }
+    },
+    {
+      "name": "ENG | England Vs South Africa",
+      "category": "Cricket",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png",
+      "tvg_id": "4251128",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e652929_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "ENG | Royal Oman Stallions Vs Majees Titans",
+      "category": "Cricket",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251113_53163_YSG_ROS_fc-App.jpg",
+      "tvg_id": "4251113",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251113_english_hls_8d3ab7325151841_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "ENG | Jwala Kings Vs Har Ki Pauri Knight",
+      "category": "Cricket",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251656_53191_JWK_HKP_FC-App.png",
+      "tvg_id": "4251656",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251656_english_hls_1d5d62472114700_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "ENG | Abu Dhabi Knight Riders Vs Gulf Giants",
+      "category": "Cricket",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/Final_Web.jpg",
+      "tvg_id": "4251082",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251082_english_hls_fa11d404c820516_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "ENG | Rayo Vallecano Vs Malaga",
+      "category": "Football",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4247731_53004_RVL_MAG_FC-App.png",
+      "tvg_id": "4247731",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4247731_english_hls_5300231cee68704_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "ENG | Manchester City Women Vs Everton Women",
+      "category": "Football",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4250785_53038_MCI-W_EVE-W_fc-app.jpg",
+      "tvg_id": "4250785",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4250785_english_hls_8c950f28aa22385_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "ENG | Charlton Athletic F.c Women Vs Arsenal Women",
+      "category": "Football",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4250786_53038_CHL-W_ARS-W_fc-app.jpg",
+      "tvg_id": "4250786",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4250786_english_hls_383bb03c1682187_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "ENG | Albacete Vs Rcd Mallorca",
+      "category": "Football",
+      "logo": "https://images.fancode.com/aig/match/v1797164445600/4251621_CASACARDS_SPORTY_APP.png",
+      "tvg_id": "4251621",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251621_english_hls_9193b9e37613039_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "ENG | Germany Women Vs Belgium Women",
+      "category": "Hockey",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251434_53183_GER-W_BEL-W_FC-App.jpg",
+      "tvg_id": "4251434",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251434_english_hls_854c36717a65711_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
     }
   ]
 }
