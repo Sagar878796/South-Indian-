@@ -1,6 +1,6 @@
 {
   "name": "SDTV LIVE",
-  "total": 1480,
+  "total": 1475,
   "channels": [
     {
       "name": "Zee Cinema HD",
@@ -18226,7 +18226,7 @@
       }
     },
     {
-      "name": "ENG | West Indies Women Vs Pakistan Women",
+      "name": "ENG | Pakistan Women Vs West Indies Women",
       "category": "Cricket",
       "logo": "https://www.fancode.com/skillup-uploads/cms-media/WI-vs-PAK_odi_fc-web.png",
       "tvg_id": "4251265",
@@ -18236,81 +18236,31 @@
       "clearkey": null
     },
     {
-      "name": "ENG | Gulf Giants Vs Abu Dhabi Knight Riders",
-      "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/Final_Web.jpg",
-      "tvg_id": "4251082",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251082_english_hls_fa11d404c820516_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Muscat Thunderers Vs Yalla Shabab Giants",
-      "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251114_53163_MAT_MFR_fc-App.jpg",
-      "tvg_id": "4251114",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251114_english_hls_18a30776d428917_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Al Nassr Fc Vs Al Kholood Club",
+      "name": "ENG | Deportivo De La Coruna Vs Real Madrid",
       "category": "Football",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/Al-Nassr-semi-webtv.png",
-      "tvg_id": "4250884",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4250884_english_hls_385ef85fbe9045_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4247732_53004_COR_RM_FC-App.png",
+      "tvg_id": "4247732",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4247732_english_hls_f5601f557c85953_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
     },
     {
-      "name": "ENG | Getafe Cf Vs Levante",
-      "category": "Football",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4247734_53004_GEF_LET_FC-App.png",
-      "tvg_id": "4247734",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4247734_english_hls_2ab0b0743d65657_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Deportivo Alaves Vs Elche Cf",
-      "category": "Football",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4247736_53004_ALA_ELC_FC-App.png",
-      "tvg_id": "4247736",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4247736_english_hls_73d39d881744511_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Sporting De Gijón Vs Leganes",
-      "category": "Football",
-      "logo": "https://images.fancode.com/aig/match/v1797164445601/4251624_CASACARDS_SPORTY_APP.png",
-      "tvg_id": "4251624",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251624_english_hls_1fa90e2dd648277_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Spain Women Vs Netherlands Women",
+      "name": "ENG | Spain Vs Netherlands",
       "category": "Hockey",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251435_53183_SPA-W_NED-W_FC-WEB.jpg",
-      "tvg_id": "4251435",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251435_english_hls_498120f3e253661_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
+      "tvg_id": "4251365",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251365_english_hls_9c642ad66d51676_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
     },
     {
-      "name": "ENG | Ny Vs Atl",
-      "category": "Golf",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Golf-old.jpg",
-      "tvg_id": "4250622",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4250622_english_hls_a7eb4b2d0d92810_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "name": "ENG | Castellón Vs Granada",
+      "category": "Football",
+      "logo": "https://images.fancode.com/aig/match/v1797164445600/4251623_CASACARDS_SPORTY_APP.png",
+      "tvg_id": "4251623",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251623_english_hls_0c1c56e39652230_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
