@@ -1,6 +1,6 @@
 {
   "name": "SDTV LIVE",
-  "total": 1473,
+  "total": 1471,
   "channels": [
     {
       "name": "Zee Cinema HD",
@@ -18144,7 +18144,7 @@
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_Tamil_HD/dash/ZEE_Tamil_HD.mpd",
       "clearkey": {
         "keyId": "32951590a5664f1d8b574e4da8c2fb56",
-        "key": "d2c31e62e9c33a9ff2de2ee9221992b9"
+        "key": "556be5c539c331b6dbbbdd11817c3e39"
       }
     },
     {
@@ -18224,26 +18224,6 @@
         "keyId": "a67982f264b84441a99741cbe97097f2",
         "key": "143cfa0b95c35a02e773c946997dc07f"
       }
-    },
-    {
-      "name": "ENG | Fc Barcelona Vs Real Sociedad",
-      "category": "Football",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4247730_53004_BAR_RS_FC-App.png",
-      "tvg_id": "4247730",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4247730_english_hls_8b60cc3a4686608_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Almería Vs Real Valladolid",
-      "category": "Football",
-      "logo": "https://images.fancode.com/aig/match/v1797164445582/4251622_CASACARDS_SPORTY_APP.png",
-      "tvg_id": "4251622",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251622_english_hls_6f31a05afb8996_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
     }
   ]
 }
