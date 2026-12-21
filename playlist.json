@@ -3,16 +3,6 @@
   "total": 1474,
   "channels": [
     {
-      "name": "2nd ODI - 21 Dec 2026 [ENG] - Bangladesh Women's Tour of New Zealand 2026",
-      "category": "sonyliv-Cricket",
-      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495350815945_NZ-W_vs_BAN-W_2nd-ODI_live_landscape_thumb.jpg",
-      "tvg_id": "",
-      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797855798~acl=/*~id=95146426967134697841828357610604~hmac=b63dcb0fa4185b2af94c131b3b328dfa6bf6e68a0dbc750f1b0eee5e29296b33",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
       "name": "Zee Cinema HD",
       "category": "Movies",
       "logo": "https://img.media.jio.com/tvpimages/76/6/300330_1768289570432_l_medium.jpg",
@@ -17620,8 +17610,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/And_Pictures_HD/dash/And_Pictures_HD.mpd",
       "clearkey": {
-        "keyId": "2fda05d7732d4be296cd104ab973cd40",
-        "key": "6a944e46d34eff7ab5755c538d7613c4"
+        "keyId": "56462087869a463788dd768ac55b7a30",
+        "key": "85d5175b5423a07d76ad0a2da4290fd4"
       }
     },
     {
@@ -17633,8 +17623,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/And_Tv_HD/dash/And_Tv_HD.mpd",
       "clearkey": {
-        "keyId": "0889499200b24cb684c382404a3c0a3d",
-        "key": "025a2e95206bd1558f1e0df01c8be588"
+        "keyId": "a571e0d8750946f4b625fa0cac5aa1f3",
+        "key": "6b14d523398be7033add01a48b8073fd"
       }
     },
     {
@@ -17699,8 +17689,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Big_Magic/dash/Big_Magic.mpd",
       "clearkey": {
-        "keyId": "3cf3c8c095764669ac7c012b19b1fee9",
-        "key": "4dcd24a9c474095cfc7d324d97a0dd12"
+        "keyId": "8580fa489bb8401d90a7f58b08104b09",
+        "key": "41cde45c61fd6a6bf62b37ec33caa20d"
       }
     },
     {
@@ -17802,8 +17792,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd",
       "clearkey": {
-        "keyId": "38774c25e6e2419ba3a277ea50d51534",
-        "key": "7ddadd3e0c61d294139f2b35add0baa7"
+        "keyId": "4f60231040b2401a871fe6bc91879783",
+        "key": "b6424cc50017dabedc6bda98ef9f00bc"
       }
     },
     {
@@ -17815,8 +17805,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_2_HD/dash/Unite8_Sports_2_HD.mpd",
       "clearkey": {
-        "keyId": "3f125262b7194c7f86cf10b335da267e",
-        "key": "f8b51d1b68f2f1de0c1d9b592caf9902"
+        "keyId": "78083d40a6754f72ab8f91f9e7a7e08c",
+        "key": "21773ff0252b2e78cea447cdd95a9ca1"
       }
     },
     {
@@ -17828,8 +17818,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Wion/dash/Wion.mpd",
       "clearkey": {
-        "keyId": "d1127b2492a34527abcefb63a795192d",
-        "key": "3ba9d91329ade2064c91c3057e42d5e7"
+        "keyId": "7787e7fdebf446ab9625b15ddc173db2",
+        "key": "e83d426878cf8e1f662e89cdd11e2f8d"
       }
     },
     {
@@ -17841,8 +17831,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Twenty_Four_Ghanta/dash/Zee_Twenty_Four_Ghanta.mpd",
       "clearkey": {
-        "keyId": "a7e3571750564f86b09ba11160c7ebdc",
-        "key": "7770eb4d9bc23203d453ef863ab1f29d"
+        "keyId": "6c17ce0bb385430eb4213fe5792be887",
+        "key": "fb1de3b687ec03d278793649b0ae210e"
       }
     },
     {
@@ -17867,8 +17857,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Anmol/dash/Zee_Anmol.mpd",
       "clearkey": {
-        "keyId": "e38e8ceb31bd45778049404b4a6abdfc",
-        "key": "dc2da73b220f10bfd0699a1eb92725a8"
+        "keyId": "a95a4dcfeae448f0af4480cafd7eddcb",
+        "key": "22e1dc58a28de05982f2c8e257e4382a"
       }
     },
     {
@@ -17880,8 +17870,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Anmol_Cinema/dash/Zee_Anmol_Cinema.mpd",
       "clearkey": {
-        "keyId": "5dd59632c95d4fe2b88e7c3ce8602559",
-        "key": "2005daebd3d95b9b5f0a2ff7c9c8a676"
+        "keyId": "1b66c1e1a4ac44028814844bba4baef8",
+        "key": "376c98996dff3f8c260954f343c36643"
       }
     },
     {
@@ -17893,8 +17883,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bangla_Cinema/dash/Zee_Bangla_Cinema.mpd",
       "clearkey": {
-        "keyId": "d24c6a7afad0415eb54c5e0e4c64b52d",
-        "key": "5c6acc946841b8aaa65848e202265f1d"
+        "keyId": "2db0d34738494688a6583044477e16f5",
+        "key": "cbdef386b665601e2eade237c504adca"
       }
     },
     {
@@ -17906,8 +17896,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_BHARAT/dash/Zee_BHARAT.mpd",
       "clearkey": {
-        "keyId": "7a66c4bb797647838c05ba892cd91dd6",
-        "key": "695a7d7e134cace2983095b4bcd56e59"
+        "keyId": "47324b1aa210405ea2fbe2a4352f5916",
+        "key": "3d93f84d71bae4d8978e5d2d70e2ef25"
       }
     },
     {
@@ -17932,8 +17922,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Biskope/dash/Zee_Biskope.mpd",
       "clearkey": {
-        "keyId": "5961de27aba34a3485e8d8d1de50a52b",
-        "key": "a79ded0b9f50a94a30b98d85adcb96d3"
+        "keyId": "58f48ac4b6824f5fb3bed1bce9e17f9c",
+        "key": "c1d8cf191f3591e5075387e78b78ee9b"
       }
     },
     {
@@ -17945,8 +17935,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bollywood/dash/Zee_Bollywood.mpd",
       "clearkey": {
-        "keyId": "388a652f5c6f4f0383d49284bd54db4a",
-        "key": "1c1b6280cfa957eb9c3505d763d309b7"
+        "keyId": "bd526c92966e45be954fb1ccf348129b",
+        "key": "3acd4c41fa36289061542be89b5afd33"
       }
     },
     {
@@ -17958,8 +17948,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Business/dash/Zee_Business.mpd",
       "clearkey": {
-        "keyId": "051afd1543db48569d246ee76fd33119",
-        "key": "f86552def98e759d0671ec0428b8e614"
+        "keyId": "ab5c70d238ed46619f01b82a54f31ef7",
+        "key": "aac536775bba24689312d1ae42766f11"
       }
     },
     {
@@ -17971,8 +17961,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Cinema_HD/dash/Zee_Cinema_HD.mpd",
       "clearkey": {
-        "keyId": "086d54905bd54864b064798d2f1c4b00",
-        "key": "2464ea41d6cdc38eae5b5096d9a6cf17"
+        "keyId": "06e76d51c7974c28807c5265ef641291",
+        "key": "30be6710bde2518e5d41e679fb9b7c10"
       }
     },
     {
@@ -17984,8 +17974,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Cinemalu_HD/dash/Zee_Cinemalu_HD.mpd",
       "clearkey": {
-        "keyId": "27b3d4e93283484c88e6991021336b06",
-        "key": "77a01e38108a8590dc3a2aa61f6d1fac"
+        "keyId": "d29a53e6c0b045af8d393e873c421fd8",
+        "key": "4eb958b66ad08a70a1a226d742c39e81"
       }
     },
     {
@@ -17997,8 +17987,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Classic/dash/Zee_Classic.mpd",
       "clearkey": {
-        "keyId": "dc3fe68fb961460aa3735d770f169eac",
-        "key": "b9550cc37ed8bdeeb8527e883b8abb8f"
+        "keyId": "ecd10322d39e4d5eb05c6e1382a76930",
+        "key": "0ecaa7f87629e4edc86d2867de70fae6"
       }
     },
     {
@@ -18010,8 +18000,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_NCR/dash/ZEE_NCR.mpd",
       "clearkey": {
-        "keyId": "02e1a52eaca6495ebd90fcb680005800",
-        "key": "5fac91bafa291f7a4cf3ec1e67d4057d"
+        "keyId": "398b483761904aae9b5f9041c6045b77",
+        "key": "187917a0b02350475e79cebc4c41f791"
       }
     },
     {
@@ -18023,8 +18013,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Kannada_HD/dash/Zee_Kannada_HD.mpd",
       "clearkey": {
-        "keyId": "636cd596ee174af7b446054ee4e306d0",
-        "key": "75166547f29c5c928f996abd848f4ac5"
+        "keyId": "42a92d839a5d44eabf1fa46187f66707",
+        "key": "94c035bdc59e71fb2da3c3663f05052d"
       }
     },
     {
@@ -18036,8 +18026,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Keralam_HD/dash/Zee_Keralam_HD.mpd",
       "clearkey": {
-        "keyId": "322db7d4d75442adb2385010777e6f3f",
-        "key": "891c3ae288b732c33c719d48ca259588"
+        "keyId": "a3d7c237500b4cc0b186ae4da3518f40",
+        "key": "434421ae3f63306ce5c5d297e198cf52"
       }
     },
     {
@@ -18049,8 +18039,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Marathi_HD/dash/Zee_Marathi_HD.mpd",
       "clearkey": {
-        "keyId": "f8867025c4404a6384349ce2aa5ace5e",
-        "key": "102483af50e06525ba2e1d47380bf26c"
+        "keyId": "c119e18f25e14628ab14b165ada7d678",
+        "key": "3cc76d3ed5ce6aa308fab8d82803e055"
       }
     },
     {
@@ -18075,8 +18065,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_News/dash/Zee_News.mpd",
       "clearkey": {
-        "keyId": "0716eabf7ef543c28bc135b7660ca8e1",
-        "key": "08339cf83f3ba00ab524f5cb9aa219bf"
+        "keyId": "858735c9c3b94dd7827ad858299b1d4f",
+        "key": "acba05cd6de734c082d983cf09d390a4"
       }
     },
     {
@@ -18101,8 +18091,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_PUNJAB_HARYANA_HIMACHAL/dash/ZEE_PUNJAB_HARYANA_HIMACHAL.mpd",
       "clearkey": {
-        "keyId": "ebb458108b1c458abcc8db14c2fde69f",
-        "key": "6c8ae58bb332e740664f886dabde9b8e"
+        "keyId": "856f0a76b01146539ba0bb32b9af3788",
+        "key": "94e5d1c694df97545d3a8a352ee3d71c"
       }
     },
     {
@@ -18114,8 +18104,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_PUNJABI/dash/ZEE_PUNJABI.mpd",
       "clearkey": {
-        "keyId": "0fdf1fbdc6534dc7a6261d784cca8d79",
-        "key": "071a75e2133feb1a6e979c27e0cf496c"
+        "keyId": "ed35cb502a7a4448aad0d9499e52a8a8",
+        "key": "1f8e392c25a6445ba4cc87ce86099aa7"
       }
     },
     {
@@ -18127,8 +18117,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Sarthak/dash/Zee_Sarthak.mpd",
       "clearkey": {
-        "keyId": "61a8b99ee851478fb67b008fe40d2395",
-        "key": "e113725d5c1bdc65bab574e4b12d66a8"
+        "keyId": "86913355def34cbfb715430d8eedd837",
+        "key": "2de6eeffaaa49e06c24d131be3f5ac58"
       }
     },
     {
@@ -18140,8 +18130,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Talkies_HD/dash/Zee_Talkies_HD.mpd",
       "clearkey": {
-        "keyId": "b9efca0701f041c9bcba9c63bde6ca32",
-        "key": "4ce19c1634ea1728190d5fe57faef950"
+        "keyId": "e591999f6e194f9a85f842bb98f1e078",
+        "key": "7ce1ac72dfe79d00d418a59a601700a7"
       }
     },
     {
@@ -18153,8 +18143,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_Tamil_HD/dash/ZEE_Tamil_HD.mpd",
       "clearkey": {
-        "keyId": "32951590a5664f1d8b574e4da8c2fb56",
-        "key": "d2c31e62e9c33a9ff2de2ee9221992b9"
+        "keyId": "f17c80eacd5645229af581e9417e2303",
+        "key": "2f87bc478b799106ba68c1ff2ecd57c7"
       }
     },
     {
@@ -18166,8 +18156,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_Telugu_HD/dash/ZEE_Telugu_HD.mpd",
       "clearkey": {
-        "keyId": "dfa63e4dca314fe291b60bcf65b719e7",
-        "key": "12a31e231f46bc9b53c69a8e4690cc14"
+        "keyId": "880ad8dc029b4988bf4e895aa96b89c6",
+        "key": "8662c7d305edb450d7592943c881f159"
       }
     },
     {
@@ -18179,8 +18169,8 @@
       "type": "mpd",
       "mpd_url": "httpS://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Thirai_SD/dash/Zee_Thirai_SD.mpd",
       "clearkey": {
-        "keyId": "9225c337b48e4ace8db3bf297a4c013b",
-        "key": "a3bc65566182958a92567712af0e6a29"
+        "keyId": "c4c2baa22274423585bb0af641ea3463",
+        "key": "0556a689abc5562a967c6afeaa98b67d"
       }
     },
     {
@@ -18192,8 +18182,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_TV_HD/dash/ZEE_TV_HD.mpd",
       "clearkey": {
-        "keyId": "340bac0aaf554ef89695f1414e3f6df8",
-        "key": "fd7faa8805e18569561338bec3d9e9b8"
+        "keyId": "1ec5cbef0deb4d568f71631e56b1c012",
+        "key": "6c281ce290eef0d67014224bf016a0eb"
       }
     },
     {
@@ -18205,8 +18195,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Yuva/dash/Zee_Yuva.mpd",
       "clearkey": {
-        "keyId": "7789a58b36cf422a9e38eb1f4e51de2a",
-        "key": "2122380569fe9dcf5cb18eb7eb05d53a"
+        "keyId": "399532fb3feb43a2ac653b55345e2fce",
+        "key": "6ad50cb508667badeaaf5c094069e420"
       }
     },
     {
@@ -18218,8 +18208,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
       "clearkey": {
-        "keyId": "7a2f20150996448c906ca3f8b829f0d2",
-        "key": "4a0e64c5c29f148371e1a6a65a6d5a7e"
+        "keyId": "f7ce5499f02d4f53815334ee0794fb06",
+        "key": "4410607c85e755184ec01aa12b37a0ee"
       }
     },
     {
@@ -18231,26 +18221,36 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zing/dash/Zing.mpd",
       "clearkey": {
-        "keyId": "a67982f264b84441a99741cbe97097f2",
-        "key": "143cfa0b95c35a02e773c946997dc07f"
+        "keyId": "f3d9fa261d8548b8ade6ee4f83234cff",
+        "key": "9b144bcdfd3646fc6ea66a506bf3c389"
       }
     },
     {
-      "name": "ENG | Tasmania Women Vs Victoria Women",
+      "name": "ENG | Canada Vs Uganda",
       "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249539_53075_TAS-W_VCT-W_fc-web.jpg",
-      "tvg_id": "4249539",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4249539_english_hls_9d9f3a5d7578273_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251200_53172_CAN_UGA_FC-App.png",
+      "tvg_id": "4251200",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251200_english_hls_fc7962e09763969_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
     },
     {
-      "name": "ENG | New Zealand Vs Australia",
+      "name": "ENG | Nepal Vs Kuwait",
       "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
-      "tvg_id": "4250960",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d91969_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251201_53172_NEP_KUW_FC-App.png",
+      "tvg_id": "4251201",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251201_english_hls_1578ab36d687449_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "ENG | Thailand Vs Philippines",
+      "category": "Cricket",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png",
+      "tvg_id": "4251684",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251684_english_hls_945f0d51f376842_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
