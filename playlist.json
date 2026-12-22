@@ -1,27 +1,7 @@
 {
   "name": "SDTV LIVE",
-  "total": 344,
+  "total": 340,
   "channels": [
-    {
-      "name": "Mumbai City FC vs Inter Kashi - 21 Dec 2026 [ENG] - MG Indian Super League 2026-27",
-      "category": "sonyliv-Football",
-      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796311296672168_ISL26_MumbaiCityFC_vs_kashi_landscape_thumb.jpg",
-      "tvg_id": "",
-      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive2112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797910925~acl=/*~id=70701443590712207660575027538940~hmac=d34635acf55b75670ffb22f0eed37f5883ff96ef725590eee831edc36f02f7ed",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "Mumbai City FC vs Inter Kashi - 21 Dec 2026 [HIN] - MG Indian Super League 2026-27",
-      "category": "sonyliv-Football",
-      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796311296672168_ISL26_MumbaiCityFC_vs_kashi_landscape_thumb.jpg",
-      "tvg_id": "",
-      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive2112/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797910925~acl=/*~id=70701443590712207660575027538940~hmac=d34635acf55b75670ffb22f0eed37f5883ff96ef725590eee831edc36f02f7ed",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
     {
       "name": "l:240,cw:1440,ch:1080,q:80,w:1440/zMnisVnhSCtr7rVGXqGLqn.jpg\",Avengers Doomsday (1080) dvd preview",
       "category": "✨New Movies",
@@ -4051,26 +4031,6 @@
         "keyId": "f3d9fa261d8548b8ade6ee4f83234cff",
         "key": "9b144bcdfd3646fc6ea66a506bf3c389"
       }
-    },
-    {
-      "name": "ENG | Ganga Warriors Vs Bhagwanpur Heroes",
-      "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251658_53191_GAW_BHW_FC-App.png",
-      "tvg_id": "4251658",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251658_english_hls_50a1940f5016129_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Al Riyadh Sc Vs Al Hilal Sfc",
-      "category": "Football",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251002_53025_ALR_AHS_FC-App_1795077050677.png",
-      "tvg_id": "4251002",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251002_english_hls_9b3feb99e447730_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
     }
   ]
 }
