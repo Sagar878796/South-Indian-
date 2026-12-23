@@ -1,7 +1,17 @@
 {
   "name": "SDTV LIVE",
-  "total": 315,
+  "total": 316,
   "channels": [
+    {
+      "name": "3rd ODI - 23 Dec 2026 [ENG] - Bangladesh Women's Tour of New Zealand 2026",
+      "category": "sonyliv-Cricket",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg",
+      "tvg_id": "",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798024767~acl=/*~id=58043321636504076507120975129203~hmac=f846ced5cbc0bfbed28caa08a29093e9245151227d8ecc93ed7fe0ff05152b0d",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
     {
       "name": "l:240,cw:1440,ch:1080,q:80,w:1440/zMnisVnhSCtr7rVGXqGLqn.jpg\",Avengers Doomsday (1080) dvd preview",
       "category": "✨New Movies",
