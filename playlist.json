@@ -3195,7 +3195,7 @@
     {
       "name": "Music India",
       "category": "Music",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9bc111a3d6f04e5bad9483462ed48e28/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/db5c90ce354d4b69a39ecfdcde51cc27/version/0",
       "tvg_id": "9487063",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Music_India/hls_fta/Music_India.m3u8",
       "type": "hls",
@@ -3307,7 +3307,7 @@
     {
       "name": "Zee Action",
       "category": "Movies",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/1939be35954742989bd03c0108a64f4c/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/34108078d7874122b00072cb48a6968a/version/0",
       "tvg_id": "9487052",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Action/dash/Zee_Action.mpd",
       "type": "mpd",
@@ -3437,7 +3437,7 @@
     {
       "name": "Zee Cinema HD",
       "category": "Movies",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/c91e031d66e1443a9412978290a260db/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/d2316f5734094e8486486d6911fe6560/version/0",
       "tvg_id": "9487096",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Cinema_HD/dash/Zee_Cinema_HD.mpd",
       "type": "mpd",
@@ -3708,21 +3708,21 @@
       }
     },
     {
-      "name": "ENG | Sydney Thunder Vs Adelaide Strikers",
+      "name": "ENG | Yalla Shabab Giants Vs Majees Titans",
       "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251276_53175_STR_THU_fc-app_1797426127097.jpg",
-      "tvg_id": "4251276",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251276_english_hls_b7bb1a075c56134_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251111_53163_YSG_MAT_fc-web.jpg",
+      "tvg_id": "4251116",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251116_english_hls_ea766a45fd26380_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
     },
     {
-      "name": "ENG | Ganga Warriors Vs Roorkee Striker",
-      "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/harimini.png",
-      "tvg_id": "4251661",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251661_english_hls_39efcaf8e577373_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "name": "ENG | Al Ahli Saudi Fc Vs Al Nassr Fc",
+      "category": "Football",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/Saudi-Super-cup-Final-Web.png",
+      "tvg_id": "4250885",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4250885_english_hls_e1ba7504fc52503_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
