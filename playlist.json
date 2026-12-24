@@ -3145,8 +3145,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Anmol_Cinema_2/dash/Anmol_Cinema_2.mpd",
       "clearkey": {
-        "keyId": "71bdd93543604a8683be1390eddb0f1a",
-        "key": "7e08f94a441387878ac3744e725aedf6"
+        "keyId": "5520aef7e39040ee841be83e6fb3075a",
+        "key": "4f6ef18396cd1df5b647f9d1506b7726"
       }
     },
     {
@@ -3313,8 +3313,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Action/dash/Zee_Action.mpd",
       "clearkey": {
-        "keyId": "9db5873ea47c46cf8e949574f9fed434",
-        "key": "06466a43d65b9e2b8424d9c2628764e0"
+        "keyId": "554a73647ada4bbc8b3da6d5ff1fa333",
+        "key": "30f2c29247ba465de5f788f6f083b0ae"
       }
     },
     {
@@ -3560,8 +3560,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Power/dash/Zee_Power.mpd",
       "clearkey": {
-        "keyId": "93221282614e430f8ea72fbe517e1ac6",
-        "key": "5b1288250caac03abce759969fabf51b"
+        "keyId": "a7e3fb7049ad4f0cba488ccfba4e2b41",
+        "key": "c60b632932f18dfdaba2e480052097b9"
       }
     },
     {
