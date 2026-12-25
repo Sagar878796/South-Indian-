@@ -1,6 +1,6 @@
 {
   "name": "SDTV LIVE",
-  "total": 315,
+  "total": 314,
   "channels": [
     {
       "name": "PGA Tour",
@@ -3271,7 +3271,7 @@
     {
       "name": "Wion",
       "category": "News",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/938610751fea47dbbaa97beae47fdc12/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/11d3678b209d426688a88adc01830f1d/version/0",
       "tvg_id": "9487082",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Wion/dash/Wion.mpd",
       "type": "mpd",
@@ -3401,7 +3401,7 @@
     {
       "name": "Zee Bollywood",
       "category": "Movies",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/e1de996d54864c78b8daf60d63974223/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/e05e21a01b244152819c56ff0d98e091/version/0",
       "tvg_id": "9487104",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bollywood/dash/Zee_Bollywood.mpd",
       "type": "mpd",
@@ -3648,7 +3648,7 @@
     {
       "name": "ZEE TV HD",
       "category": "Entertainment",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/04bc627420754c2592f21bb6c37d7f41/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/5b482a5812954a6283eee57219904e56/version/0",
       "tvg_id": "9487083",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_TV_HD/dash/ZEE_TV_HD.mpd",
       "type": "mpd",
@@ -3696,16 +3696,6 @@
         "keyId": "8d3691a49edc4d9ca5af820702add771",
         "key": "de0881ab521820ba8bb4cf72e91869d1"
       }
-    },
-    {
-      "name": "ENG | Walton Vs Blue Star",
-      "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251688_53196_WAL_BLS_fc-App.jpg",
-      "tvg_id": "4251688",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251688_english_hls_7c707bb04c63129_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
     }
   ]
 }
