@@ -1,6 +1,6 @@
 {
   "name": "SDTV LIVE",
-  "total": 316,
+  "total": 315,
   "channels": [
     {
       "name": "PGA Tour",
@@ -2114,6 +2114,16 @@
       }
     },
     {
+      "name": "Hotstar  [Hindi]",
+      "category": "✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",
+      "logo": "https://iili.io/LwD9EPoJ.png",
+      "tvg_id": "",
+      "url": "https://live-jiol.cdn.hotstar.com/hls/live/2024725/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_ap.m3u8?a=ns&hdnea=exp=1798198988~acl=/hls/live/2024725/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026~ttl=86400~type=free~data=ip=XaNF2EjDqbeE0GBLIH2lyH-userid=8W4KWRqOhibYtWscoDJbGC2iz5ialLi35dIXGQqbFbfw-did=bYm7mpPZh1EPNLq8IreK7L-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=a8a64b1b8c71409951272c42a5da023b2d92b162f8312a23a0d0bd194cbeb1a7|Cookie=hdntl=exp=1798198988~acl=/hls/live/2024725/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026~ttl=86400~type=free~data=ip=XaNF2EjDqbeE0GBLIH2lyH-userid=8W4KWRqOhibYtWscoDJbGC2iz5ialLi35dIXGQqbFbfw-did=bYm7mpPZh1EPNLq8IreK7L-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=a8a64b1b8c71409951272c42a5da023b2d92b162f8312a23a0d0bd194cbeb1a7&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
       "name": "Star Sports 2 Digital",
       "category": "Sports",
       "logo": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7957/1783000567957-h",
@@ -3185,7 +3195,7 @@
     {
       "name": "Music India",
       "category": "Music",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/db5c90ce354d4b69a39ecfdcde51cc27/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9bc111a3d6f04e5bad9483462ed48e28/version/0",
       "tvg_id": "9487063",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Music_India/hls_fta/Music_India.m3u8",
       "type": "hls",
@@ -3696,26 +3706,6 @@
         "keyId": "2c41ff45cae94ab08cebf93e0032ed8e",
         "key": "f1d8e2e058b42ee314a69860d1ea0d80"
       }
-    },
-    {
-      "name": "ENG | Hobart Hurricanes Vs Melbourne Renegades",
-      "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251277_53175_REN_HUR_fc-app_1797426126764.jpg",
-      "tvg_id": "4251277",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251277_english_hls_588c016b3393054_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Citizens Bank Vs Acme",
-      "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251687_53196_ACM_CIB_fc-App.jpg",
-      "tvg_id": "4251687",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251687_english_hls_d31e618a5759730_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
     }
   ]
 }
