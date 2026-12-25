@@ -1,6 +1,6 @@
 {
   "name": "SDTV LIVE",
-  "total": 314,
+  "total": 315,
   "channels": [
     {
       "name": "PGA Tour",
@@ -3635,7 +3635,7 @@
     {
       "name": "Zee Thirai",
       "category": "Movies",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/cef53bf4b0cd4d79913452f6f645c13f/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/52a61ca3a8d0466492b16fe324dfe66c/version/0",
       "tvg_id": "9649000",
       "url": "httpS://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Thirai_SD/dash/Zee_Thirai_SD.mpd",
       "type": "mpd",
@@ -3696,6 +3696,16 @@
         "keyId": "8d3691a49edc4d9ca5af820702add771",
         "key": "de0881ab521820ba8bb4cf72e91869d1"
       }
+    },
+    {
+      "name": "ENG | Walton Vs Blue Star",
+      "category": "Cricket",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251688_53196_WAL_BLS_fc-App.jpg",
+      "tvg_id": "4251688",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251688_english_hls_7c707bb04c63129_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
     }
   ]
 }
