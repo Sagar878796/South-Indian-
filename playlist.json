@@ -1,6 +1,6 @@
 {
   "name": "SDTV LIVE",
-  "total": 315,
+  "total": 318,
   "channels": [
     {
       "name": "PGA Tour",
@@ -3135,8 +3135,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Anmol_Cinema_2/dash/Anmol_Cinema_2.mpd",
       "clearkey": {
-        "keyId": "5520aef7e39040ee841be83e6fb3075a",
-        "key": "4f6ef18396cd1df5b647f9d1506b7726"
+        "keyId": "abf426d705894b3e9b7a3f23274ec444",
+        "key": "7fe43d2c90bbbe1c020cd149d0d659f5"
       }
     },
     {
@@ -3303,8 +3303,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Action/dash/Zee_Action.mpd",
       "clearkey": {
-        "keyId": "554a73647ada4bbc8b3da6d5ff1fa333",
-        "key": "30f2c29247ba465de5f788f6f083b0ae"
+        "keyId": "ad4bb7d8d32e4ac3bbe27fd5baa5e30f",
+        "key": "4bc404e4593542bdc1223658b27c7f35"
       }
     },
     {
@@ -3550,8 +3550,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Power/dash/Zee_Power.mpd",
       "clearkey": {
-        "keyId": "a7e3fb7049ad4f0cba488ccfba4e2b41",
-        "key": "c60b632932f18dfdaba2e480052097b9"
+        "keyId": "555aa18a2f694aafaa84623fd4578e5a",
+        "key": "d1c57418eed4aa3f2705b27360452f5b"
       }
     },
     {
@@ -3583,7 +3583,7 @@
     {
       "name": "Zee Sarthak",
       "category": "Entertainment",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/c86007cd6db744eeb8b6f8431e4f363a/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9e787a13afa1447abde693bf57f7f9db/version/0",
       "tvg_id": "9487093",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Sarthak/dash/Zee_Sarthak.mpd",
       "type": "mpd",
@@ -3635,7 +3635,7 @@
     {
       "name": "Zee Thirai",
       "category": "Movies",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/52a61ca3a8d0466492b16fe324dfe66c/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/cef53bf4b0cd4d79913452f6f645c13f/version/0",
       "tvg_id": "9649000",
       "url": "httpS://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Thirai_SD/dash/Zee_Thirai_SD.mpd",
       "type": "mpd",
@@ -3698,11 +3698,41 @@
       }
     },
     {
-      "name": "ENG | Australia Vs New Zealand",
+      "name": "ENG | Sydney Sixers Vs Brisbane Heat",
       "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
-      "tvg_id": "4250961",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d062275_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251278_53175_SIX_HEA_fc-app_1797426127790.jpg",
+      "tvg_id": "4251278",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251278_english_hls_681266424990356_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "ENG | South Africa Vs England",
+      "category": "Cricket",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png",
+      "tvg_id": "4251129",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc3172189_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "ENG | Seven Rings Vs Citizens Bank",
+      "category": "Cricket",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251689_53196_SER_CIB_fc-App.jpg",
+      "tvg_id": "4251689",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251689_english_hls_7fd3c2e96863079_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "ENG | Western Sydney Wanderers Vs Newcastle Jets",
+      "category": "Football",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249880_53101_SYW_NJ_fc-Web_1792223294397.jpg",
+      "tvg_id": "4249880",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4249880_english_hls_1e1bf61aa051731_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
