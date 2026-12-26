@@ -1,6 +1,6 @@
 {
   "name": "SDTV LIVE",
-  "total": 314,
+  "total": 315,
   "channels": [
     {
       "name": "PGA Tour",
@@ -3696,6 +3696,16 @@
         "keyId": "8d3691a49edc4d9ca5af820702add771",
         "key": "de0881ab521820ba8bb4cf72e91869d1"
       }
+    },
+    {
+      "name": "ENG | Australia Vs New Zealand",
+      "category": "Cricket",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
+      "tvg_id": "4250961",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d062275_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
     }
   ]
 }
