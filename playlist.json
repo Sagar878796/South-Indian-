@@ -1,6 +1,6 @@
 {
   "name": "SDTV LIVE",
-  "total": 316,
+  "total": 314,
   "channels": [
     {
       "name": "PGA Tour",
@@ -3696,26 +3696,6 @@
         "keyId": "8d3691a49edc4d9ca5af820702add771",
         "key": "de0881ab521820ba8bb4cf72e91869d1"
       }
-    },
-    {
-      "name": "ENG | Blackburn Rovers F.c. Vs Birmingham City F.c.",
-      "category": "Football",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4250032_52993_BLK_BIR_fc-web.jpg",
-      "tvg_id": "4250032",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4250032_english_hls_b7466131379173_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Peterborough United Vs Wycombe Wanderers",
-      "category": "Football",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
-      "tvg_id": "4249808",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4249808_english_hls_da46e3f2be75131_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
     }
   ]
 }
