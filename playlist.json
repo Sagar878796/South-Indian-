@@ -1,17 +1,7 @@
 {
   "name": "SDTV LIVE",
-  "total": 315,
+  "total": 314,
   "channels": [
-    {
-      "name": "Auckland Aces vs Northern Brave - 27 Dec 2026  [ENG] - Men's Super Smash 2026/27",
-      "category": "sonyliv-Cricket",
-      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031469/1798206878860934_super_smash_AucklandAces_v_NorthernBrave_landscape_thumb.jpg",
-      "tvg_id": "",
-      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798393492~acl=/*~id=81316954357577647073939030611053~hmac=a3b9857b5964d8c27d0408df186952c84672c38ccf514aca3bb0eb9fa72e42e6",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
     {
       "name": "PGA Tour",
       "category": "Sports",
@@ -3411,7 +3401,7 @@
     {
       "name": "Zee Bollywood",
       "category": "Movies",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/e1de996d54864c78b8daf60d63974223/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/e05e21a01b244152819c56ff0d98e091/version/0",
       "tvg_id": "9487104",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bollywood/dash/Zee_Bollywood.mpd",
       "type": "mpd",
