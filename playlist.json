@@ -1,6 +1,6 @@
 {
   "name": "SDTV LIVE",
-  "total": 315,
+  "total": 317,
   "channels": [
     {
       "name": "PGA Tour",
@@ -3135,8 +3135,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Anmol_Cinema_2/dash/Anmol_Cinema_2.mpd",
       "clearkey": {
-        "keyId": "abf426d705894b3e9b7a3f23274ec444",
-        "key": "7fe43d2c90bbbe1c020cd149d0d659f5"
+        "keyId": "b9b3d3553789403cab5b76c179430c0e",
+        "key": "3be8f2151d4bb88234b08581a1df5215"
       }
     },
     {
@@ -3225,7 +3225,7 @@
     {
       "name": "Sansad TV 1",
       "category": "Entertainment",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/599cdaeda82a49bda2daf6f649eb2065/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/ca626f335d7647178e790a05cf1c9ffa/version/0",
       "tvg_id": "9487056",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sansad_TV_HD/hls_fta/Sansad_TV_HD.m3u8",
       "type": "hls",
@@ -3303,8 +3303,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Action/dash/Zee_Action.mpd",
       "clearkey": {
-        "keyId": "ad4bb7d8d32e4ac3bbe27fd5baa5e30f",
-        "key": "4bc404e4593542bdc1223658b27c7f35"
+        "keyId": "e3af3ed44a3f41d3be0b76e66027b511",
+        "key": "1804b7d5de3275cd26f8fbf1144c4939"
       }
     },
     {
@@ -3550,8 +3550,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Power/dash/Zee_Power.mpd",
       "clearkey": {
-        "keyId": "555aa18a2f694aafaa84623fd4578e5a",
-        "key": "d1c57418eed4aa3f2705b27360452f5b"
+        "keyId": "255ee18044df40c09656f771c5759bfa",
+        "key": "ae6951668babf614030e2cf16d4ae26f"
       }
     },
     {
@@ -3635,7 +3635,7 @@
     {
       "name": "Zee Thirai",
       "category": "Movies",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/cef53bf4b0cd4d79913452f6f645c13f/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/52a61ca3a8d0466492b16fe324dfe66c/version/0",
       "tvg_id": "9649000",
       "url": "httpS://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Thirai_SD/dash/Zee_Thirai_SD.mpd",
       "type": "mpd",
@@ -3698,11 +3698,31 @@
       }
     },
     {
-      "name": "ENG | Australia Vs New Zealand",
+      "name": "ENG | South Africa Vs England",
       "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
-      "tvg_id": "4250961",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d025446_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png",
+      "tvg_id": "4251129",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31766200_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "ENG | Brisbane Heat Vs Adelaide Strikers",
+      "category": "Cricket",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251281_53175_HEA_STR_fc-app_1797426127631.jpg",
+      "tvg_id": "4251281",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251281_english_hls_3e3c28e3f233030_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "ENG | Acme Vs Walton",
+      "category": "Cricket",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251691_53196_ACM_WAL_fc-App.jpg",
+      "tvg_id": "4251691",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251691_english_hls_49a135db7529213_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
