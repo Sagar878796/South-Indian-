@@ -1,6 +1,6 @@
 {
   "name": "SDTV LIVE",
-  "total": 317,
+  "total": 314,
   "channels": [
     {
       "name": "PGA Tour",
@@ -3155,7 +3155,7 @@
     {
       "name": "DD Bharti",
       "category": "Entertainment",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9ac9516189654175bffc220b723e928d/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/aa28f872001347398405b24f3bd4f634/version/0",
       "tvg_id": "9487060",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/DD_Bharti/hls_fta/DD_Bharti.m3u8",
       "type": "hls",
@@ -3185,7 +3185,7 @@
     {
       "name": "Music India",
       "category": "Music",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9bc111a3d6f04e5bad9483462ed48e28/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/db5c90ce354d4b69a39ecfdcde51cc27/version/0",
       "tvg_id": "9487063",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Music_India/hls_fta/Music_India.m3u8",
       "type": "hls",
@@ -3505,7 +3505,7 @@
     {
       "name": "Zee Marathi HD",
       "category": "Entertainment",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9d03463ae16544f2b87dd2e173b22685/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/6c1a3ab9184942cbbc39c0e7a399d086/version/0",
       "tvg_id": "9504795",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Marathi_HD/dash/Zee_Marathi_HD.mpd",
       "type": "mpd",
@@ -3674,7 +3674,7 @@
     {
       "name": "Zee Zest",
       "category": "Entertainment",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/d2cc8c4a35c44b0bb21c05185150f4a0/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/180b6b1cab5e4dd4bd44f50d80045491/version/0",
       "tvg_id": "9650645",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
       "type": "mpd",
@@ -3696,36 +3696,6 @@
         "keyId": "3c295c865ff742a29be41676189b39e1",
         "key": "523b83b9d01099829c71f8f6d02438c4"
       }
-    },
-    {
-      "name": "ENG | South Africa Vs England",
-      "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png",
-      "tvg_id": "4251129",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31766200_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Brisbane Heat Vs Adelaide Strikers",
-      "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251281_53175_HEA_STR_fc-app_1797426127631.jpg",
-      "tvg_id": "4251281",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251281_english_hls_3e3c28e3f233030_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Acme Vs Walton",
-      "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251691_53196_ACM_WAL_fc-App.jpg",
-      "tvg_id": "4251691",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251691_english_hls_49a135db7529213_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
     }
   ]
 }
