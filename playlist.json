@@ -1,17 +1,7 @@
 {
   "name": "SDTV LIVE",
-  "total": 340,
+  "total": 339,
   "channels": [
-    {
-      "name": "Northern Brave vs Central Stags - 30 Dec 2026  [ENG] - Men's Super Smash 2026/27",
-      "category": "sonyliv-Cricket",
-      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031487/1798284854700155_SuperSmash_mens_Northern_Brave_vs_Central_Stags_landscape_thumb.jpg",
-      "tvg_id": "",
-      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798660037~acl=/*~id=10958730374134301068222059655073~hmac=79af9e39a3eef4cf88f40d717bfac729b0df2daf64be70356221b85d1feca607",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
     {
       "name": "PGA Tour",
       "category": "Sports",
@@ -3211,7 +3201,7 @@
     {
       "name": "Fakt Marathi",
       "category": "Entertainment",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/ae070314dd2c4cf7bba1fdc37bcfcebc/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/a924cd82e1d44b9cad4a6f62daee5126/version/0",
       "tvg_id": "9487064",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Fakt_Marathi/hls_fta/Fakt_Marathi.m3u8",
       "type": "hls",
@@ -3720,7 +3710,7 @@
     {
       "name": "Zee Bollywood",
       "category": "Movies",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/e1de996d54864c78b8daf60d63974223/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/e05e21a01b244152819c56ff0d98e091/version/0",
       "tvg_id": "9487104",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bollywood/dash/Zee_Bollywood.mpd",
       "type": "mpd",
