@@ -1,6 +1,6 @@
 {
   "name": "SDTV LIVE",
-  "total": 316,
+  "total": 314,
   "channels": [
     {
       "name": "PGA Tour",
@@ -1343,19 +1343,6 @@
       "clearkey": {
         "keyId": "1994b1df7dfd2e8a8d7b9bf3fb900285",
         "key": "22a1444b3da18e139191665b3d652835"
-      }
-    },
-    {
-      "name": "q_85,w_250/dhome/posters/44c5d57c-c3bd-4ea6-a367-52c4388e5287.jpg\",DD SPORTS 1",
-      "category": "Sports",
-      "logo": "",
-      "tvg_id": "",
-      "url": "https://ottlive.dishhome.com.np/protected/jATOzZkB0RDJ74Ryniuo/dash/manifest.mpd",
-      "type": "mpd",
-      "mpd_url": "https://ottlive.dishhome.com.np/protected/jATOzZkB0RDJ74Ryniuo/dash/manifest.mpd",
-      "clearkey": {
-        "keyId": "https",
-        "key": "//raw.githubusercontent.com/Prtstream820894/Prt-live/refs/heads/main/key.json"
       }
     },
     {
@@ -3155,7 +3142,7 @@
     {
       "name": "DD Bharti",
       "category": "Entertainment",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/aa28f872001347398405b24f3bd4f634/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9ac9516189654175bffc220b723e928d/version/0",
       "tvg_id": "9487060",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/DD_Bharti/hls_fta/DD_Bharti.m3u8",
       "type": "hls",
@@ -3175,7 +3162,7 @@
     {
       "name": "Fakt Marathi",
       "category": "Entertainment",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/a924cd82e1d44b9cad4a6f62daee5126/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/ae070314dd2c4cf7bba1fdc37bcfcebc/version/0",
       "tvg_id": "9487064",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Fakt_Marathi/hls_fta/Fakt_Marathi.m3u8",
       "type": "hls",
@@ -3185,7 +3172,7 @@
     {
       "name": "Music India",
       "category": "Music",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/db5c90ce354d4b69a39ecfdcde51cc27/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9bc111a3d6f04e5bad9483462ed48e28/version/0",
       "tvg_id": "9487063",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Music_India/hls_fta/Music_India.m3u8",
       "type": "hls",
@@ -3401,7 +3388,7 @@
     {
       "name": "Zee Bollywood",
       "category": "Movies",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/e05e21a01b244152819c56ff0d98e091/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/e1de996d54864c78b8daf60d63974223/version/0",
       "tvg_id": "9487104",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bollywood/dash/Zee_Bollywood.mpd",
       "type": "mpd",
@@ -3505,7 +3492,7 @@
     {
       "name": "Zee Marathi HD",
       "category": "Entertainment",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/6c1a3ab9184942cbbc39c0e7a399d086/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9d03463ae16544f2b87dd2e173b22685/version/0",
       "tvg_id": "9504795",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Marathi_HD/dash/Zee_Marathi_HD.mpd",
       "type": "mpd",
@@ -3674,7 +3661,7 @@
     {
       "name": "Zee Zest",
       "category": "Entertainment",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/180b6b1cab5e4dd4bd44f50d80045491/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/d2cc8c4a35c44b0bb21c05185150f4a0/version/0",
       "tvg_id": "9650645",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
       "type": "mpd",
@@ -3698,21 +3685,11 @@
       }
     },
     {
-      "name": "ENG | South Africa Vs England",
-      "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png",
-      "tvg_id": "4251129",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31792543_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
-    {
-      "name": "ENG | Melbourne Stars Vs Hobart Hurricanes",
-      "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251282_53175_HUR_STA_fc-app_1797426126876.jpg",
-      "tvg_id": "4251282",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251282_english_hls_643a1fad0875177_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "name": "ENG | Wrexham A.f.c. Vs Blackburn Rovers F.c.",
+      "category": "Football",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4250033_52993_WRX_BLK_fc-web.jpg",
+      "tvg_id": "4250033",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4250033_english_hls_c3790a1cf735830_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
