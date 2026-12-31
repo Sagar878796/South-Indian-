@@ -1,6 +1,6 @@
 {
   "name": "SDTV LIVE",
-  "total": 339,
+  "total": 338,
   "channels": [
     {
       "name": "PGA Tour",
@@ -3548,7 +3548,7 @@
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Udaya_Music/dash/Sun_Udaya_Music.mpd",
       "clearkey": {
         "keyId": "d0ff5c5196a3482ba46b086d0471bbd2",
-        "key": "c6ad55b723d2274d5e5f5d08d14bf866"
+        "key": "21f3bb32b8f591d87b9624c814361bf6"
       }
     },
     {
@@ -4005,16 +4005,6 @@
         "keyId": "7a77799820e44b87a5287e821db47a49",
         "key": "69e22578f2949221594232a081a4eac1"
       }
-    },
-    {
-      "name": "ENG | Southampton F.c. Vs West Ham United",
-      "category": "Football",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4250034_52993_SOU_WHU_fc-web.jpg",
-      "tvg_id": "4250034",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4250034_english_hls_b2f8fdeaca98600_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
     }
   ]
 }
