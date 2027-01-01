@@ -1,17 +1,7 @@
 {
   "name": "SDTV LIVE",
-  "total": 341,
+  "total": 339,
   "channels": [
-    {
-      "name": "Day 1 - 1 Jan 2027 [ENG] - United Cup 2027",
-      "category": "sonyliv-Tennis",
-      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg",
-      "tvg_id": "",
-      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798847697~acl=/*~id=66326850974783301204766185849634~hmac=3b9990a35fe18297ea8150b26ea66a21224058f34e06dae2dafd8b41558f8689",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
-    },
     {
       "name": "PGA Tour",
       "category": "Sports",
@@ -3191,7 +3181,7 @@
     {
       "name": "DD Bharti",
       "category": "Entertainment",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9ac9516189654175bffc220b723e928d/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/aa28f872001347398405b24f3bd4f634/version/0",
       "tvg_id": "9487060",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/DD_Bharti/hls_fta/DD_Bharti.m3u8",
       "type": "hls",
@@ -4003,7 +3993,7 @@
     {
       "name": "Zee Zest",
       "category": "Entertainment",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/d2cc8c4a35c44b0bb21c05185150f4a0/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/180b6b1cab5e4dd4bd44f50d80045491/version/0",
       "tvg_id": "9650645",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
       "type": "mpd",
@@ -4025,16 +4015,6 @@
         "keyId": "6b15cb4758d14a3db0626a2067946047",
         "key": "62eaa1fdf89058448759e7027aae45a9"
       }
-    },
-    {
-      "name": "ENG | Hobart Hurricanes Vs Brisbane Heat",
-      "category": "Cricket",
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251286_53175_HEA_HUR_fc-app_1797426127823.jpg",
-      "tvg_id": "4251286",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251286_english_hls_d4bca2c25175540_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
-      "type": "hls",
-      "mpd_url": "",
-      "clearkey": null
     }
   ]
 }
