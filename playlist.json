@@ -1,7 +1,17 @@
 {
   "name": "SDTV LIVE",
-  "total": 339,
+  "total": 341,
   "channels": [
+    {
+      "name": "Day 1 - 1 Jan 2027 [ENG] - United Cup 2027",
+      "category": "sonyliv-Tennis",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg",
+      "tvg_id": "",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798847697~acl=/*~id=66326850974783301204766185849634~hmac=3b9990a35fe18297ea8150b26ea66a21224058f34e06dae2dafd8b41558f8689",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
     {
       "name": "PGA Tour",
       "category": "Sports",
@@ -3122,8 +3132,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Adithya_TV/dash/Adithya_TV.mpd",
       "clearkey": {
-        "keyId": "9c8461f430b74d4890377b16b62dcf02",
-        "key": "d0c97e6f59b8e4fec2b92de794b7dcf6"
+        "keyId": "a11d792200a741c99847b3a6e80b8f09",
+        "key": "cc5efb7e4335cf8d74ec951e5575841b"
       }
     },
     {
@@ -3135,8 +3145,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Anmol_Cinema_2/dash/Anmol_Cinema_2.mpd",
       "clearkey": {
-        "keyId": "051280eb44894a5fb5d6e12b87a99c67",
-        "key": "141616cebf9c55d44e5861eab623fa83"
+        "keyId": "a4582c0878f64bec9ff4653b61c71503",
+        "key": "42c814a494591bd48cd67a94c91763d3"
       }
     },
     {
@@ -3175,7 +3185,7 @@
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Chutti_TV/dash/Chutti_TV.mpd",
       "clearkey": {
         "keyId": "e54a828535084cd59770eefef08ee989",
-        "key": "3086b871d65a9db084e088bba0203fa5"
+        "key": "c57daf36cff95271161c3c9639209c78"
       }
     },
     {
@@ -3622,8 +3632,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Action/dash/Zee_Action.mpd",
       "clearkey": {
-        "keyId": "42011ae2dc4b4855bd0d239d2abd57de",
-        "key": "7ad58b19b0f7855fa3dd724e438af544"
+        "keyId": "faaddfba3fa84f82a6581281813bcd6e",
+        "key": "8926f25304f3af7056a8707394bd2e58"
       }
     },
     {
@@ -3869,8 +3879,8 @@
       "type": "mpd",
       "mpd_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Power/dash/Zee_Power.mpd",
       "clearkey": {
-        "keyId": "46865610e3af41e19228d667116cbe4d",
-        "key": "4169ca5e0fe5dcf63014f2a2cfbd3303"
+        "keyId": "a241a260539a449180176cd7be6d90ee",
+        "key": "8de63a660f5dcb7f5c0420329af3d7b5"
       }
     },
     {
@@ -4015,6 +4025,16 @@
         "keyId": "6b15cb4758d14a3db0626a2067946047",
         "key": "62eaa1fdf89058448759e7027aae45a9"
       }
+    },
+    {
+      "name": "ENG | Hobart Hurricanes Vs Brisbane Heat",
+      "category": "Cricket",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251286_53175_HEA_HUR_fc-app_1797426127823.jpg",
+      "tvg_id": "4251286",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251286_english_hls_d4bca2c25175540_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
     }
   ]
 }
