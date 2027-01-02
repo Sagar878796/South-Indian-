@@ -1,13 +1,13 @@
 {
   "name": "SDTV LIVE",
-  "total": 340,
+  "total": 342,
   "channels": [
     {
       "name": "Day 2 - 2 Jan 2027 [ENG] - United Cup 2027",
       "category": "sonyliv-Tennis",
       "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031654/1798708831331811_United_Cup_2027_day2_live_landscape_thumb.jpg",
       "tvg_id": "",
-      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798919172~acl=/*~id=41684441648331027588899877285295~hmac=3e0fe8f99b30af8f4df696b812c624cb8eaae94b3ea7fb4bfccd6fb300c8bc37",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798946464~acl=/*~id=73108033130745149811970693812596~hmac=96a41983b82111df722ca67e95dd1eeef0dcb29273fc48438b1baa2dce7e95a0",
       "type": "hls",
       "mpd_url": "",
       "clearkey": null
@@ -3191,7 +3191,7 @@
     {
       "name": "DD Bharti",
       "category": "Entertainment",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/aa28f872001347398405b24f3bd4f634/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9ac9516189654175bffc220b723e928d/version/0",
       "tvg_id": "9487060",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/DD_Bharti/hls_fta/DD_Bharti.m3u8",
       "type": "hls",
@@ -3977,7 +3977,7 @@
     {
       "name": "ZEE TV HD",
       "category": "Entertainment",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/04bc627420754c2592f21bb6c37d7f41/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/5b482a5812954a6283eee57219904e56/version/0",
       "tvg_id": "9487083",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_TV_HD/dash/ZEE_TV_HD.mpd",
       "type": "mpd",
@@ -4003,7 +4003,7 @@
     {
       "name": "Zee Zest",
       "category": "Entertainment",
-      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/180b6b1cab5e4dd4bd44f50d80045491/version/0",
+      "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/d2cc8c4a35c44b0bb21c05185150f4a0/version/0",
       "tvg_id": "9650645",
       "url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
       "type": "mpd",
@@ -4025,6 +4025,26 @@
         "keyId": "6b09438d960a456085b9c6e2e44ecc4b",
         "key": "347eb8a1d85a12c0456792946e5cee05"
       }
+    },
+    {
+      "name": "ENG | Rayo Vallecano Vs Atletico De Madrid",
+      "category": "Football",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4247743_53004_RVL_ATM_FC-App.png",
+      "tvg_id": "4247743",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4247743_english_hls_97a91d4b524205_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
+    {
+      "name": "ENG | Levante Vs Valencia Cf",
+      "category": "Football",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4247746_53004_LET_VAL_FC-App.png",
+      "tvg_id": "4247746",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4247746_english_hls_2f23f0867172312_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
     }
   ]
 }
