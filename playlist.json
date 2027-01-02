@@ -1,7 +1,17 @@
 {
   "name": "SDTV LIVE",
-  "total": 339,
+  "total": 340,
   "channels": [
+    {
+      "name": "Day 2 - 2 Jan 2027 [ENG] - United Cup 2027",
+      "category": "sonyliv-Tennis",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031654/1798708831331811_United_Cup_2027_day2_live_landscape_thumb.jpg",
+      "tvg_id": "",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798894317~acl=/*~id=26029068537022491116235336891453~hmac=708988479fba39d6d27895dda61b813353652eea9cc5084d10ef4287d23870e7",
+      "type": "hls",
+      "mpd_url": "",
+      "clearkey": null
+    },
     {
       "name": "PGA Tour",
       "category": "Sports",
